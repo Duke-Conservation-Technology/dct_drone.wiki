@@ -49,7 +49,7 @@ the code from this repository running:
 
 ## 2. Setting up your drone hardware
 
-Your drone hardware may use the Erle Brain 3 as its flight controller. In the future, Pixhawk based drones may be accepted to.
+Your drone hardware may use the Erle Brain 3 as its flight controller. In the future, Pixhawk based drones may be accepted too.
 
 ### Drones with Erle Brain 3 flight controller
 
