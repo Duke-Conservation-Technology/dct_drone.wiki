@@ -1,4 +1,3 @@
-# Recommended Reading
 ## Project overviews
 * [[System Overview|System Overview]]
 
