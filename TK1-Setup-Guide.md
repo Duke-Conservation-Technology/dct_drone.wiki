@@ -34,10 +34,10 @@ This guide covers how to set of an Nvidia Jetson TK1 with the proper software an
 5. Follow Jetson Hack's [Grinch Kernel installation guide](http://www.jetsonhacks.com/2015/05/26/install-grinch-kernel-for-l4t-21-3-on-nvidia-jetson-tk1/).
 6. Install ROS by following [this guide](http://wiki.ros.org/NvidiaJetsonTK1) on the ROS Wiki.
 7. Set up your ROS environment with [this guide](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).
-8. Install `ar_track_alvar` by running `sudo apt-get install ros-indigo-ar-track-alvar`
 9. Get the [See3CAM_CU130](https://www.e-consystems.com/UltraHD-USB-Camera.asp) USB Camera working by following the notes below along with [this guide](https://www.e-consystems.com/Articles/Camera/USB-3-Camera-on-JetsonTK1-kit.asp).
    * Skip the "Prerequisites" section.
    * Skip the "Enabling HID support" section.
    * At the "Enabling USB 3.0 support" section, follow [this Jetson Hacks guide](http://www.jetsonhacks.com/2015/05/26/install-grinch-kernel-for-l4t-21-3-on-nvidia-jetson-tk1/) instead.
    * The "Improving performance of CPU" is optional.
    * Follow the "See3camguvcview" section to ensure the camera is working.
+9. Make sure you have completed the additional steps from the [[Building a Drone from Scratch|Building a Drone from Scratch]] guide.
