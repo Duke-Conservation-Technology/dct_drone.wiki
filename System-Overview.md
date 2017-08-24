@@ -1,4 +1,3 @@
-# Design
 In this document, we'll cover
 * The different major components of the drone
 * The differences between TK1 and TX2 based drones
