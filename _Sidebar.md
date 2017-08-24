@@ -1,4 +1,5 @@
 ## Project description
+* [[Home|Home]]
 * [[System Overview|System Overview]]
 
 ## Setup guides
