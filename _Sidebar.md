@@ -1,4 +1,4 @@
-## Project overviews
+## Project overview
 * [[System Overview|System Overview]]
 
 ## Setup guides
