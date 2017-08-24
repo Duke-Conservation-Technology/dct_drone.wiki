@@ -82,10 +82,4 @@ In this guide, we will cover how to set up a TX2 with the proper software for th
 
     * To get the IMX377 camera working in ROS, it is easiest to install the `jetson_csi_cam` ROS package. Just follow the steps on the `jetson_csi_cam` [GitHub page](https://github.com/peter-moran/jetson_csi_cam) and the camera should be up and running.
 
-9.  Install [ar\_track\_alvar](http://wiki.ros.org/ar_track_alvar)
-
-    * Simply install via `apt-get` by running `sudo apt-get install ros-kinetic-ar-track-alvar` and it will be ready.
-
-10.  Install our custom software for the animal tracking drone.
-
-  * TBD.
+9. Make sure you have completed the additional steps from the [[Building a Drone from Scratch|Building a Drone from Scratch]] guide.
