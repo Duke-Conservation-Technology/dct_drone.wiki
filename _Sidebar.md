@@ -1,6 +1,5 @@
 ## Project description
 * [[Home|Home]]
-* [[System Overview|System Overview]]
 
 ## Setup guides
 * [[TX2 Setup Guide|TX2-Setup-Guide]]
