@@ -4,6 +4,8 @@ In this guide, we will cover how to set up a TX2 with the proper software for th
 * The camera drivers
 * and more...
 
+> **New Here?** If you are just getting started, it may be more helpful to start from the [[Building a Drone from Scratch|Building a Drone from Scratch]] guide.
+
 ## What we are installing
 
 1. [Nvidia Jetpack 3.0](https://developer.nvidia.com/embedded/jetpack-3_0), which includes...
