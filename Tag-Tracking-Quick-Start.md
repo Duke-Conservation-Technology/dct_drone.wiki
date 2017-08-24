@@ -67,3 +67,9 @@ In the `Displays` there is an `Add` button at the bottom left. Clicking on this 
 3. Click `Add`, stay on the `By display type` tab, click on `TF`, and then `Ok`. 
 
 After that, feel free to walk around with the `tag_0` you printed out and see how well the camera can detect it!
+
+## Video Example
+Here's an [example video](https://drive.google.com/file/d/0B2nWdaU6KVztd3FKZ2s0NW5SSmc/view) of what it looks like to run all the code and visualize it on the TX2 (click the image to go to the video).
+
+<a href="https://drive.google.com/file/d/0B2nWdaU6KVztd3FKZ2s0NW5SSmc/view" target="_blank">
+<img src="https://lh6.googleusercontent.com/HeDwvdk8dmY5p3U1FikvyyCC8ytMQIDW7PInDb48V-mgVYV-gyClD_fxZzHNbffriu7uzIHx2nBDdfk=w1920-h1080-n-k-rw" alt="Video Link" width="600"></a>
