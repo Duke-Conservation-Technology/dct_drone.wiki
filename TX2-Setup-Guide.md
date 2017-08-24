@@ -1,4 +1,3 @@
-# TX2 Setup
 In this guide, we will cover how to set up a TX2 with the proper software for the drone, including:
 * Nvidia's flavor of the Ubuntu operating system
 * ROS
