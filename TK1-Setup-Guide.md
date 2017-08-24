@@ -1,5 +1,7 @@
 This guide covers how to set of an Nvidia Jetson TK1 with the proper software and settings for use with the drone.
 
+> **New Here?** If you are just getting started, it may be more helpful to start from the [[Building a Drone from Scratch|Building a Drone from Scratch]] guide.
+
 ## What we are installing
 
 1. [Nvidia Jetpack 2.2](https://developer.nvidia.com/embedded/jetpack-2_2), which includes...
